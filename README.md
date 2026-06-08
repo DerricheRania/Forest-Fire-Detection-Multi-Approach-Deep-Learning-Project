@@ -1,0 +1,1 @@
+# Forest-Fire-Detection-Multi-Approach-Deep-Learning-Project
